@@ -3,19 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Douglaswood Scout Centre | Outdoor Adventures in Angus</title>
+    <title>Douglaswood Scout Centre | Outdoor Adventures in Angus, Scotland</title>
     <meta name="description" content="Douglaswood Scout Centre - Nestled in the heart of Angus, 9 miles from Dundee. Premium campsite, lodges, and outdoor activities for Scouts and youth groups.">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <img src="images/logo.png" alt="Douglaswood Scout Centre" class="nav-logo">
-            </div>
+        <div class="nav-container">
+            <a href="#home" class="nav-brand">
+                <img src="images/logo-white.png" alt="Douglaswood Scout Centre" class="nav-logo">
+            </a>
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
                 <span></span>
                 <span></span>
@@ -24,11 +26,11 @@
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#accommodation" class="nav-link">Stay</a></li>
-                <li><a href="#camping" class="nav-link">Camp</a></li>
-                <li><a href="#activities" class="nav-link">Explore</a></li>
+                <li><a href="#stay" class="nav-link">Stay</a></li>
+                <li><a href="#camp" class="nav-link">Camp</a></li>
+                <li><a href="#explore" class="nav-link">Explore</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><a href="#booking" class="nav-link nav-cta">Book Now</a></li>
+                <li><a href="#book" class="nav-link nav-cta">Book Now</a></li>
             </ul>
         </div>
     </nav>
@@ -36,52 +38,58 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-background">
-            <img src="images/hero-campsite.jpg" alt="Douglaswood Campsite">
-            <div class="hero-gradient"></div>
+            <img src="images/campsite-main.jpg" alt="Douglaswood Scout Centre Campsite" class="hero-image">
+            <div class="hero-overlay"></div>
         </div>
         <div class="hero-content">
-            <span class="hero-badge">Established Scout Centre</span>
+            <div class="hero-badge">
+                <i class="fas fa-campground"></i>
+                <span>Scout Association Approved</span>
+            </div>
             <h1 class="hero-title">
                 Where Adventure<br>
-                <span class="gradient-text">Meets Nature</span>
+                <span class="accent">Meets Nature</span>
             </h1>
             <p class="hero-description">
                 Nestled in the heart of Angus, just 9 miles from Dundee. Premium facilities for Scouts, 
                 youth groups, and outdoor enthusiasts seeking unforgettable experiences.
             </p>
             <div class="hero-cta">
-                <a href="#booking" class="btn btn-primary">
+                <a href="#book" class="btn btn-primary">
                     <span>Book Your Stay</span>
                     <i class="fas fa-arrow-right"></i>
                 </a>
                 <a href="#about" class="btn btn-secondary">
-                    <i class="fas fa-play"></i>
-                    <span>Discover More</span>
+                    <i class="fas fa-play-circle"></i>
+                    <span>Watch Video</span>
                 </a>
             </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-number">350+</span>
-                    <span class="stat-label">Campers</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">10</span>
-                    <span class="stat-label">Camping Areas</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">58</span>
-                    <span class="stat-label">Beds</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">9mi</span>
-                    <span class="stat-label">From Dundee</span>
-                </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number" data-target="350">0</span>
+                <span class="stat-suffix">+</span>
+                <span class="stat-label">Campers</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="10">0</span>
+                <span class="stat-label">Camping Areas</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="58">0</span>
+                <span class="stat-label">Beds</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="9">0</span>
+                <span class="stat-suffix">mi</span>
+                <span class="stat-label">From Dundee</span>
             </div>
         </div>
         <div class="scroll-indicator">
-            <div class="scroll-mouse">
-                <div class="scroll-wheel"></div>
-            </div>
+            <div class="scroll-arrow"></div>
             <span>Scroll to explore</span>
         </div>
     </section>
@@ -90,11 +98,26 @@
     <section id="about" class="about">
         <div class="container">
             <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-image-main">
+                        <img src="images/campsite-main.jpg" alt="Douglaswood Campsite">
+                        <div class="floating-card">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <span class="floating-number">50+</span>
+                                <span class="floating-text">Years of Adventure</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-secondary">
+                        <img src="images/campsite-map.jpg" alt="Campsite Map">
+                    </div>
+                </div>
                 <div class="about-content">
-                    <span class="section-badge">About Us</span>
+                    <span class="section-tag">About Us</span>
                     <h2 class="section-title">
-                        A Legacy of Outdoor<br>
-                        <span class="gradient-text">Adventure</span>
+                        A Legacy of<br>
+                        <span class="accent">Outdoor Adventure</span>
                     </h2>
                     <p class="about-text">
                         Douglaswood Scout Centre has been a home for outdoor learning and adventure for generations. 
@@ -106,27 +129,27 @@
                         we have everything you need to create lasting memories and build essential life skills.
                     </p>
                     <div class="about-features">
-                        <div class="feature">
+                        <div class="feature-item">
                             <div class="feature-icon">
-                                <i class="fas fa-shield-alt"></i>
+                                <i class="fas fa-shield-check"></i>
                             </div>
                             <div class="feature-text">
                                 <h4>Safe Environment</h4>
                                 <p>Secure facilities with 24/7 support</p>
                             </div>
                         </div>
-                        <div class="feature">
+                        <div class="feature-item">
                             <div class="feature-icon">
-                                <i class="fas fa-mountain"></i>
+                                <i class="fas fa-compass"></i>
                             </div>
                             <div class="feature-text">
                                 <h4>Outdoor Activities</h4>
                                 <p>Everything within 10 miles</p>
                             </div>
                         </div>
-                        <div class="feature">
+                        <div class="feature-item">
                             <div class="feature-icon">
-                                <i class="fas fa-award"></i>
+                                <i class="fas fa-certificate"></i>
                             </div>
                             <div class="feature-text">
                                 <h4>Scout Approved</h4>
@@ -135,90 +158,81 @@
                         </div>
                     </div>
                 </div>
-                <div class="about-images">
-                    <div class="about-image main">
-                        <img src="images/hero-campsite.jpg" alt="Douglaswood Campsite">
-                    </div>
-                    <div class="about-badge">
-                        <i class="fas fa-star"></i>
-                        <span>Premium Facilities</span>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
 
     <!-- Accommodation Section -->
-    <section id="accommodation" class="accommodation">
+    <section id="stay" class="accommodation">
         <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Accommodation</span>
+            <div class="section-header center">
+                <span class="section-tag">Accommodation</span>
                 <h2 class="section-title">
-                    Comfortable <span class="gradient-text">Lodges</span>
+                    Comfortable <span class="accent">Lodges</span>
                 </h2>
-                <p class="section-subtitle">
-                    Modern facilities designed for groups of all sizes
-                </p>
+                <p class="section-subtitle">Modern facilities designed for groups of all sizes</p>
             </div>
             <div class="accommodation-grid">
-                <div class="accommodation-card featured">
-                    <div class="card-image">
-                        <div class="card-badge">Popular</div>
+                <div class="lodge-card featured">
+                    <div class="lodge-image">
+                        <div class="lodge-badge">
+                            <i class="fas fa-star"></i>
+                            <span>Most Popular</span>
+                        </div>
                     </div>
-                    <div class="card-content">
-                        <div class="card-header">
+                    <div class="lodge-content">
+                        <div class="lodge-header">
                             <h3>Carolina Lodge</h3>
-                            <div class="capacity-badge">
-                                <i class="fas fa-user"></i>
+                            <div class="capacity">
+                                <i class="fas fa-users"></i>
                                 <span>24 beds</span>
                             </div>
                         </div>
-                        <p class="card-description">
-                            Perfect for medium-sized groups with comfortable bunk bed accommodation 
-                            and full facilities.
+                        <p class="lodge-description">
+                            Perfect for medium-sized groups with comfortable bunk bed accommodation and full facilities.
                         </p>
-                        <ul class="card-features">
-                            <li><i class="fas fa-check"></i> 3 rooms (4 beds each)</li>
-                            <li><i class="fas fa-check"></i> 1 large room (12 beds)</li>
-                            <li><i class="fas fa-check"></i> Kitchen & dining area</li>
-                            <li><i class="fas fa-check"></i> Activities space</li>
-                            <li><i class="fas fa-check"></i> Modern bathrooms</li>
+                        <ul class="lodge-features">
+                            <li><i class="fas fa-check-circle"></i> 3 rooms (4 beds each)</li>
+                            <li><i class="fas fa-check-circle"></i> 1 large room (12 beds)</li>
+                            <li><i class="fas fa-check-circle"></i> Kitchen & dining area</li>
+                            <li><i class="fas fa-check-circle"></i> Activities space</li>
+                            <li><i class="fas fa-check-circle"></i> Modern bathrooms</li>
                         </ul>
-                        <a href="mailto:bookings@douglaswood.org.uk?subject=Carolina%20Lodge%20Booking" class="btn btn-outline">
+                        <a href="mailto:bookings@douglaswood.org.uk?subject=Carolina%20Lodge%20Booking" class="btn btn-outline-dark">
                             <span>Enquire Now</span>
                             <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
                 </div>
-                <div class="accommodation-card">
-                    <div class="card-image">
+                <div class="lodge-card">
+                    <div class="lodge-image larg">
                     </div>
-                    <div class="card-content">
-                        <div class="card-header">
+                    <div class="lodge-content">
+                        <div class="lodge-header">
                             <h3>Larg Centre</h3>
-                            <div class="capacity-badge">
-                                <i class="fas fa-user"></i>
+                            <div class="capacity">
+                                <i class="fas fa-users"></i>
                                 <span>34 beds</span>
                             </div>
                         </div>
-                        <p class="card-description">
+                        <p class="lodge-description">
                             Spacious accommodation ideal for larger groups and troop gatherings.
                         </p>
-                        <ul class="card-features">
-                            <li><i class="fas fa-check"></i> 5 bedrooms</li>
-                            <li><i class="fas fa-check"></i> All with bunk beds</li>
-                            <li><i class="fas fa-check"></i> Large common area</li>
-                            <li><i class="fas fa-check"></i> Full kitchen facilities</li>
-                            <li><i class="fas fa-check"></i> Perfect for large troops</li>
+                        <ul class="lodge-features">
+                            <li><i class="fas fa-check-circle"></i> 5 bedrooms</li>
+                            <li><i class="fas fa-check-circle"></i> All with bunk beds</li>
+                            <li><i class="fas fa-check-circle"></i> Large common area</li>
+                            <li><i class="fas fa-check-circle"></i> Full kitchen facilities</li>
+                            <li><i class="fas fa-check-circle"></i> Perfect for large troops</li>
                         </ul>
-                        <a href="mailto:bookings@douglaswood.org.uk?subject=Larg%20Centre%20Booking" class="btn btn-outline">
+                        <a href="mailto:bookings@douglaswood.org.uk?subject=Larg%20Centre%20Booking" class="btn btn-outline-dark">
                             <span>Enquire Now</span>
                             <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
                 </div>
             </div>
-            <div class="info-box">
+            <div class="info-notice">
                 <i class="fas fa-info-circle"></i>
                 <p><strong>Note:</strong> If booking for 2+ consecutive days, an overnight booking is required.</p>
             </div>
@@ -226,182 +240,243 @@
     </section>
 
     <!-- Camping Section -->
-    <section id="camping" class="camping">
+    <section id="camp" class="camping">
         <div class="container">
-            <div class="section-header light">
-                <span class="section-badge">Campsite</span>
-                <h2 class="section-title">
-                    Experience the <span class="gradient-text">Great Outdoors</span>
-                </h2>
-                <p class="section-subtitle">
-                    10 camping areas with capacity for up to 350 campers
-                </p>
+            <div class="camping-header">
+                <div class="camping-text">
+                    <span class="section-tag light">Campsite</span>
+                    <h2 class="section-title light">
+                        Experience the<br>
+                        <span class="accent-light">Great Outdoors</span>
+                    </h2>
+                    <p class="section-subtitle light">10 camping areas with capacity for up to 350 campers</p>
+                </div>
+                <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank" class="btn btn-light">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Book Campsite</span>
+                </a>
             </div>
             <div class="camping-grid">
-                <div class="camping-feature">
-                    <div class="feature-number">01</div>
+                <div class="camp-feature">
+                    <div class="camp-icon">
+                        <i class="fas fa-campground"></i>
+                    </div>
                     <h3>10 Camping Areas</h3>
-                    <p>Varied capacities to suit patrols, troops, and large groups</p>
+                    <p>Varied capacities for patrols, troops, and large groups</p>
                 </div>
-                <div class="camping-feature">
-                    <div class="feature-number">02</div>
+                <div class="camp-feature">
+                    <div class="camp-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
                     <h3>350 Capacity</h3>
-                    <p>Full campsite capacity for large events and jamborees</p>
+                    <p>Full campsite capacity for events and jamborees</p>
                 </div>
-                <div class="camping-feature">
-                    <div class="feature-number">03</div>
+                <div class="camp-feature">
+                    <div class="camp-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
                     <h3>Fresh Water</h3>
-                    <p>Water taps conveniently located near each camping area</p>
+                    <p>Water taps near each camping area</p>
                 </div>
-                <div class="camping-feature">
-                    <div class="feature-number">04</div>
+                <div class="camp-feature">
+                    <div class="camp-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
                     <h3>Campfire Circles</h3>
-                    <p>Dedicated areas for evening gatherings and activities</p>
+                    <p>Dedicated evening gathering areas</p>
                 </div>
-                <div class="camping-feature">
-                    <div class="feature-number">05</div>
+                <div class="camp-feature">
+                    <div class="camp-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
                     <h3>Woodland Trails</h3>
-                    <p>Explore natural surroundings and local wildlife</p>
+                    <p>Natural surroundings and wildlife</p>
                 </div>
-                <div class="camping-feature">
-                    <div class="feature-number">06</div>
-                    <h3>Patrol & Troop</h3>
-                    <p>Areas designed for both small and large group camping</p>
+                <div class="camp-feature">
+                    <div class="camp-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Patrol & Troop Areas</h3>
+                    <p>Designed for all group sizes</p>
                 </div>
-            </div>
-            <div class="camping-cta">
-                <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank" class="btn btn-primary btn-large">
-                    <i class="fas fa-calendar-check"></i>
-                    <span>Book Campsite Online</span>
-                </a>
             </div>
         </div>
     </section>
 
-    <!-- Site Layout Section -->
-    <section class="site-layout">
+    <!-- Site Map Section -->
+    <section class="site-map">
         <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Site Layout</span>
+            <div class="section-header center">
+                <span class="section-tag">Site Layout</span>
                 <h2 class="section-title">
-                    Explore Our <span class="gradient-text">Facilities</span>
+                    Explore Our <span class="accent">Facilities</span>
                 </h2>
-                <p class="section-subtitle">
-                    Aerial views of Douglaswood Scout Centre
-                </p>
+                <p class="section-subtitle">Aerial view of Douglaswood Scout Centre</p>
             </div>
-            <div class="layout-grid">
-                <div class="layout-item">
-                    <img src="images/campsite-photo1.jpg" alt="Douglaswood Campsite Aerial View">
-                    <div class="layout-caption">
-                        <h4>Campsite Overview</h4>
-                        <p>Main camping areas and facilities</p>
+            <div class="map-wrapper">
+                <div class="map-image">
+                    <img src="images/campsite-map.jpg" alt="Douglaswood Campsite Map">
+                    <div class="map-overlay">
+                        <a href="images/campsite-map.jpg" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-expand"></i>
+                            <span>View Full Map</span>
+                        </a>
                     </div>
                 </div>
-                <div class="layout-item">
-                    <img src="images/campsite-photo2.jpg" alt="Douglaswood Facilities">
-                    <div class="layout-caption">
-                        <h4>Centre Facilities</h4>
-                        <p>Accommodation and activity areas</p>
-                    </div>
-                </div>
-            </div>
-            <div class="layout-download">
-                <a href="images/campsite-map.jpg" target="_blank" class="btn btn-outline">
-                    <i class="fas fa-map"></i>
-                    <span>View Full Campsite Map</span>
-                </a>
             </div>
         </div>
     </section>
 
     <!-- Activities Section -->
-    <section id="activities" class="activities">
+    <section id="explore" class="activities">
         <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Explore</span>
+            <div class="section-header center">
+                <span class="section-tag">Explore</span>
                 <h2 class="section-title">
-                    Adventure <span class="gradient-text">Awaits</span>
+                    Adventure <span class="accent">Awaits</span>
                 </h2>
-                <p class="section-subtitle">
-                    Everything within a 10-mile radius
-                </p>
+                <p class="section-subtitle">Everything within a 10-mile radius</p>
             </div>
             <div class="activities-tabs">
-                <button class="tab-btn active" data-tab="dundee">Dundee</button>
-                <button class="tab-btn" data-tab="parks">Country Parks</button>
-                <button class="tab-btn" data-tab="outdoor">Outdoor</button>
+                <button class="tab-btn active" data-tab="dundee">
+                    <i class="fas fa-city"></i>
+                    <span>Dundee</span>
+                </button>
+                <button class="tab-btn" data-tab="parks">
+                    <i class="fas fa-tree"></i>
+                    <span>Country Parks</span>
+                </button>
+                <button class="tab-btn" data-tab="outdoor">
+                    <i class="fas fa-hiking"></i>
+                    <span>Outdoor</span>
+                </button>
             </div>
             <div class="activities-content">
                 <div class="tab-content active" id="dundee">
-                    <div class="activity-grid">
+                    <div class="activities-grid">
                         <a href="https://www.mcmanus.co.uk/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-landmark"></i></div>
-                            <h4>McManus Galleries</h4>
-                            <p>Art gallery and museum</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>McManus Galleries</h4>
+                                <p>Art gallery and museum</p>
+                                <span class="activity-distance"><i class="fas fa-map-marker-alt"></i> 9 miles</span>
+                            </div>
                         </a>
                         <a href="https://dundeeicearena.co.uk/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-icicles"></i></div>
-                            <h4>Ice Arena</h4>
-                            <p>Ice skating and events</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                <i class="fas fa-icicles"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Ice Arena</h4>
+                                <p>Ice skating and events</p>
+                                <span class="activity-distance"><i class="fas fa-map-marker-alt"></i> 9 miles</span>
+                            </div>
                         </a>
                         <a href="https://www.rrsdiscovery.co.uk/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-ship"></i></div>
-                            <h4>RRS Discovery</h4>
-                            <p>Historic research ship</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                                <i class="fas fa-ship"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>RRS Discovery</h4>
+                                <p>Historic research ship</p>
+                                <span class="activity-distance"><i class="fas fa-map-marker-alt"></i> 9 miles</span>
+                            </div>
                         </a>
                         <a href="https://www.frigateunicorn.org/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-anchor"></i></div>
-                            <h4>Frigate Unicorn</h4>
-                            <p>Warship museum</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                                <i class="fas fa-anchor"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Frigate Unicorn</h4>
+                                <p>Warship museum</p>
+                                <span class="activity-distance"><i class="fas fa-map-marker-alt"></i> 9 miles</span>
+                            </div>
                         </a>
                         <a href="https://www.verdantworks.co.uk/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-industry"></i></div>
-                            <h4>Verdant Works</h4>
-                            <p>Heritage museum</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                                <i class="fas fa-industry"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Verdant Works</h4>
+                                <p>Heritage museum</p>
+                                <span class="activity-distance"><i class="fas fa-map-marker-alt"></i> 9 miles</span>
+                            </div>
                         </a>
                         <div class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-film"></i></div>
-                            <h4>Cinemas</h4>
-                            <p>Multiple options</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Cinemas</h4>
+                                <p>Multiple options</p>
+                                <span class="activity-distance"><i class="fas fa-map-marker-alt"></i> 9 miles</span>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="tab-content" id="parks">
-                    <div class="activity-grid">
-                        <a href="https://www.angusalive.scot/countryside-adventure/visit-us/monikie-country-park/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-map-marked"></i></div>
-                            <h4>Monikie Country Park</h4>
-                            <p>5 min drive - Activities & ranger guides</p>
+                    <div class="activities-grid">
+                        <a href="https://www.angusalive.scot/countryside-adventure/visit-us/monikie-country-park/" target="_blank" class="activity-card large">
+                            <div class="activity-image" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Monikie Country Park</h4>
+                                <p>5 min drive - Activities & ranger guided activities</p>
+                                <span class="activity-distance"><i class="fas fa-car"></i> 5 min</span>
+                            </div>
                         </a>
-                        <a href="https://www.angusalive.scot/countryside-adventure/visit-us/crombie-country-park/" target="_blank" class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-water"></i></div>
-                            <h4>Crombie Country Park</h4>
-                            <p>10 min drive - Water sports & nature walks</p>
+                        <a href="https://www.angusalive.scot/countryside-adventure/visit-us/crombie-country-park/" target="_blank" class="activity-card large">
+                            <div class="activity-image" style="background: linear-gradient(135deg, #2193b0 0%, #6dd5ed 100%);">
+                                <i class="fas fa-water"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Crombie Country Park</h4>
+                                <p>10 min drive - Water sports & guided nature walks</p>
+                                <span class="activity-distance"><i class="fas fa-car"></i> 10 min</span>
+                            </div>
                         </a>
                     </div>
                 </div>
                 <div class="tab-content" id="outdoor">
-                    <div class="activity-grid">
+                    <div class="activities-grid">
                         <div class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-swimmer"></i></div>
-                            <h4>Water Sports</h4>
-                            <p>Available within 10 miles</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                <i class="fas fa-swimmer"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Water Sports</h4>
+                                <p>Available within 10 miles</p>
+                            </div>
                         </div>
                         <div class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-mountain"></i></div>
-                            <h4>Climbing</h4>
-                            <p>Abseiling & rock climbing</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Climbing</h4>
+                                <p>Abseiling & rock climbing</p>
+                            </div>
                         </div>
                         <div class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-hiking"></i></div>
-                            <h4>Hill Walking</h4>
-                            <p>Scenic trails & rambling</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                                <i class="fas fa-hiking"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Hill Walking</h4>
+                                <p>Scenic trails & rambling</p>
+                            </div>
                         </div>
                         <div class="activity-card">
-                            <div class="activity-icon"><i class="fas fa-horse"></i></div>
-                            <h4>Pony Trekking</h4>
-                            <p>Guided rides available</p>
+                            <div class="activity-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                                <i class="fas fa-horse"></i>
+                            </div>
+                            <div class="activity-info">
+                                <h4>Pony Trekking</h4>
+                                <p>Guided rides available</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -410,100 +485,117 @@
     </section>
 
     <!-- Booking Section -->
-    <section id="booking" class="booking">
+    <section id="book" class="booking">
         <div class="container">
             <div class="booking-wrapper">
                 <div class="booking-content">
-                    <span class="section-badge">Booking</span>
+                    <span class="section-tag">Book Your Stay</span>
                     <h2 class="section-title">
                         Ready to Start Your<br>
-                        <span class="gradient-text">Adventure?</span>
+                        <span class="accent">Adventure?</span>
                     </h2>
                     <p class="booking-text">
-                        Book your stay at Douglaswood Scout Centre. Whether you're planning a weekend 
-                        camp, a week-long adventure, or just need outdoor activity space, we've got you covered.
+                        Book your stay at Douglaswood Scout Centre. Whether you're planning a weekend camp, 
+                        a week-long adventure, or need outdoor activity space, we've got you covered.
                     </p>
                     <div class="booking-methods">
-                        <div class="method">
+                        <div class="method-card">
                             <div class="method-icon">
                                 <i class="fas fa-laptop"></i>
                             </div>
                             <div class="method-text">
-                                <h4>Online</h4>
-                                <p>Book camping via Online Scout Manager</p>
+                                <h4>Online Booking</h4>
+                                <p>Quick camping reservations via Online Scout Manager</p>
                             </div>
                         </div>
-                        <div class="method">
+                        <div class="method-card">
                             <div class="method-icon">
                                 <i class="fas fa-envelope"></i>
                             </div>
                             <div class="method-text">
-                                <h4>Email</h4>
-                                <p>For lodges and exclusive bookings</p>
+                                <h4>Email Enquiry</h4>
+                                <p>For lodge bookings and exclusive use</p>
                             </div>
                         </div>
                     </div>
-                    <div class="upgrade-notice">
-                        <i class="fas fa-hammer"></i>
-                        <p><strong>Site Upgrade:</strong> We're improving facilities across the site. Thank you for your patience.</p>
+                </div>
+                <div class="booking-cards">
+                    <div class="booking-card primary">
+                        <div class="card-header">
+                            <i class="fas fa-calendar-check"></i>
+                            <h3>Book Online</h3>
+                        </div>
+                        <p>Quick and easy booking for camping</p>
+                        <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank" class="btn btn-white">
+                            <span>Book via OSM</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <div class="booking-card secondary">
+                        <div class="card-header">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email Us</h3>
+                        </div>
+                        <p>For lodges and group bookings</p>
+                        <a href="mailto:bookings@douglaswood.org.uk" class="btn btn-outline-white">
+                            <span>Send Enquiry</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
                     </div>
                 </div>
-                <div class="booking-cta-box">
-                    <h3>Book Online</h3>
-                    <p>Quick and easy booking for camping and standard reservations</p>
-                    <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank" class="btn btn-primary btn-large">
-                        <i class="fas fa-external-link-alt"></i>
-                        <span>Book via OSM</span>
-                    </a>
-                    <div class="divider">or</div>
-                    <a href="mailto:bookings@douglaswood.org.uk" class="btn btn-outline">
-                        <i class="fas fa-envelope"></i>
-                        <span>Email Enquiry</span>
-                    </a>
-                </div>
             </div>
+        </div>
+        <div class="upgrade-banner">
+            <i class="fas fa-tools"></i>
+            <p><strong>Site Upgrade in Progress:</strong> We're improving facilities across the site. Thank you for your patience.</p>
         </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Contact</span>
+            <div class="section-header center">
+                <span class="section-tag">Contact</span>
                 <h2 class="section-title">
-                    Get In <span class="gradient-text">Touch</span>
+                    Get In <span class="accent">Touch</span>
                 </h2>
             </div>
             <div class="contact-grid">
                 <div class="contact-info">
                     <div class="contact-card">
-                        <div class="contact-icon">
+                        <div class="contact-icon-wrapper">
                             <i class="fas fa-envelope"></i>
                         </div>
-                        <h4>Email</h4>
-                        <a href="mailto:bookings@douglaswood.org.uk">bookings@douglaswood.org.uk</a>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:bookings@douglaswood.org.uk">bookings@douglaswood.org.uk</a>
+                        </div>
                     </div>
                     <div class="contact-card">
-                        <div class="contact-icon">
+                        <div class="contact-icon-wrapper">
                             <i class="fas fa-map-marker-alt"></i>
                         </div>
-                        <h4>Location</h4>
-                        <p>Douglaswood Scout Centre<br>Angus, Scotland<br>9 miles from Dundee<br>Just off the B978</p>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Douglaswood Scout Centre<br>Angus, Scotland<br>Just off the B978</p>
+                        </div>
                     </div>
                     <div class="contact-card">
-                        <div class="contact-icon">
+                        <div class="contact-icon-wrapper">
                             <i class="fas fa-globe"></i>
                         </div>
-                        <h4>Online</h4>
-                        <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank">Online Scout Manager</a>
+                        <div class="contact-details">
+                            <h4>Online Booking</h4>
+                            <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank">Online Scout Manager</a>
+                        </div>
                     </div>
                 </div>
-                <div class="contact-map">
+                <div class="contact-map-wrapper">
                     <iframe 
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2166.6360267894374!2d-2.8487836840211167!3d56.56543598077023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48866c5c7f6e1a1b%3A0x8c7b0e2b2b2b2b2b!2sDouglaswood%20Scout%20Centre!5e0!3m2!1sen!2suk!4v1234567890" 
                         width="100%" 
                         height="100%" 
-                        style="border:0; min-height: 400px;" 
+                        style="border:0;" 
                         allowfullscreen="" 
                         loading="lazy">
                     </iframe>
@@ -515,28 +607,42 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
+            <div class="footer-top">
                 <div class="footer-brand">
-                    <img src="images/logo.png" alt="Douglaswood Scout Centre" class="footer-logo">
-                    <p>Where adventure meets nature</p>
+                    <img src="images/logo-white.png" alt="Douglaswood Scout Centre" class="footer-logo">
+                    <p>Where adventure meets nature. Creating memories since 1970.</p>
+                    <div class="charity-info">
+                        <i class="fas fa-heart"></i>
+                        <span>Registered Charity SC004220</span>
+                    </div>
                 </div>
                 <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#accommodation">Stay</a>
-                    <a href="#camping">Camp</a>
-                    <a href="#activities">Explore</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-social">
-                    <a href="mailto:bookings@douglaswood.org.uk" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#stay">Accommodation</a>
+                        <a href="#camp">Camping</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Explore</h4>
+                        <a href="#explore">Activities</a>
+                        <a href="#book">Book Now</a>
+                        <a href="#contact">Contact</a>
+                        <a href="images/campsite-map.jpg" target="_blank">Site Map</a>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Douglaswood Scout Centre. All rights reserved.</p>
-                <p class="transfer-note">Website ready for ownership transfer</p>
+                <div class="footer-social">
+                    <a href="mailto:bookings@douglaswood.org.uk" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.onlinescoutmanager.co.uk/v/douglaswood" target="_blank" aria-label="Online Scout Manager">
+                        <i class="fas fa-calendar-check"></i>
+                    </a>
+                </div>
             </div>
         </div>
     </footer>
