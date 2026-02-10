@@ -1,0 +1,13 @@
+{
+  "name": "douglaswood-website",
+  "version": "1.0.0",
+  "description": "A complete, responsive website for Douglaswood Scout Centre in Angus, Scotland.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
